@@ -28,6 +28,8 @@ cp -r skills/new-task ~/.cursor/skills/
 
 | Skill | Kurzbeschreibung | Details |
 | --- | --- | --- |
+| [aura-documentation](skills/aura-documentation/) | Projekt-Doku nach Aura-Standard anlegen, migrieren oder erweitern (`docs/aura/`), Research-First mit gezieltem Interview | [SKILL.md](skills/aura-documentation/SKILL.md) |
+| [agent-error-improvement](skills/agent-error-improvement/) | Post-Mortem nach Agent-Fehlern, Ursache einordnen, Prävention vorschlagen (Rule/Skill/Check) — nur mit expliziter Freigabe anlegen | [SKILL.md](skills/agent-error-improvement/SKILL.md) |
 | [new-task](skills/new-task/) | Neue Aufgabe im Backlog anlegen (`/new-task`), Aufwand schätzen, grobe Task-Datei unter `docs/tasks/01-planned/` | [README](skills/new-task/README.md) |
 
 ## Beitragen
