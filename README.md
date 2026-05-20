@@ -1,4 +1,4 @@
-# floplo-skills
+# Floplo-skills
 
 Kuratierte **Agent Skills** für KI-Coding-Agenten — primär [Cursor](https://cursor.com/docs/skills), kompatibel mit dem offenen [Agent-Skills-Standard](https://agentskills.io/).
 
